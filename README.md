@@ -24,6 +24,10 @@ hisabdo-ai-ml-internship/
 │   ├── student_information.py
 │   └── ai_ml_basics.md
 │
+├── Day-02/
+│   ├── student_data_analysis.py
+│   └── day2_notes.md
+│
 ├── .gitignore
 ├── README.md
 └── ...
