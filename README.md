@@ -1,0 +1,28 @@
+# HisabDo AI/ML Internship
+
+This repository contains my projects, assignments, learning resources, and practical work completed during the HisabDo AI/ML Internship Bootcamp.
+
+## About the Internship
+
+The internship focuses on developing practical knowledge and skills in:
+
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Python Programming
+- Data Processing
+- AI/ML Projects
+- Git and GitHub
+
+## Repository Structure
+
+```text
+hisabdo-ai-ml-internship/
+│
+├── Day-01/
+│   ├── student_information.py
+│   └── ai_ml_basics.md
+│
+├── README.md
+└── ...
