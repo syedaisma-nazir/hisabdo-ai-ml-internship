@@ -1,0 +1,29 @@
+{
+  "transactions": [
+    {
+      "description": "Bought groceries",
+      "amount": 4500,
+      "category": "Food & Groceries"
+    },
+    {
+      "description": "Supermarket shopping",
+      "amount": 3000,
+      "category": "Food & Groceries"
+    },
+    {
+      "description": "Petrol for car",
+      "amount": 5000,
+      "category": "Transportation"
+    },
+    {
+      "description": "Electricity bill",
+      "amount": 8500,
+      "category": "Bills"
+    },
+    {
+      "description": "Purchased medicine",
+      "amount": 2800,
+      "category": "Healthcare"
+    }
+  ]
+}
