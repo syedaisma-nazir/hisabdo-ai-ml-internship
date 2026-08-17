@@ -1,0 +1,9 @@
+[
+    {
+        "description": "Bought groceries from supermarket",
+        "amount": 4500,
+        "payment_method": "Debit Card",
+        "category": "Food & Groceries",
+        "confidence": 0.00
+    }
+]
