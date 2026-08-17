@@ -195,3 +195,9 @@ plt.title("Baseline vs Tuned Model Metrics")
 plt.tight_layout()
 plt.savefig("Day-06/charts/metrics_comparison.png")
 plt.show()
+import joblib
+
+# Save the best model
+joblib.dump(best_model, "Day-07/student_model.pkl")
+
+print("Model saved successfully!")
