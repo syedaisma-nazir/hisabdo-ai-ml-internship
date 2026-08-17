@@ -1,0 +1,22 @@
+[
+    {
+        "description": "Bought groceries from supermarket",
+        "amount": 4500,
+        "payment_method": "Debit Card"
+    },
+    {
+        "description": "Petrol filled in car",
+        "amount": 5000,
+        "payment_method": "Cash"
+    },
+    {
+        "description": "Paid electricity bill",
+        "amount": 8500,
+        "payment_method": "Bank Transfer"
+    },
+    {
+        "description": "Purchased medicine from pharmacy",
+        "amount": 2800,
+        "payment_method": "Debit Card"
+    }
+]
