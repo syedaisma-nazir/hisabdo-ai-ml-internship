@@ -1,0 +1,27 @@
+[
+    {
+        "description": "Bought groceries from supermarket",
+        "category": "Food & Groceries",
+        "confidence": "Model generated"
+    },
+    {
+        "description": "Filled petrol in my car",
+        "category": "Transportation",
+        "confidence": "Model generated"
+    },
+    {
+        "description": "Paid monthly internet bill",
+        "category": "Bills",
+        "confidence": "Model generated"
+    },
+    {
+        "description": "Purchased medicine from pharmacy",
+        "category": "Healthcare",
+        "confidence": "Model generated"
+    },
+    {
+        "description": "Bought a new pair of shoes",
+        "category": "Shopping",
+        "confidence": "Model generated"
+    }
+]
